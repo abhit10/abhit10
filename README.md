@@ -114,4 +114,4 @@
 I'm always open to conversations about machine learning, data pipelines, full-stack systems, or internship/entry-level opportunities in data science. Feel free to reach out — I'd love to connect.
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhit10/)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhit132005@gmailm.com)
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhit132005@gmail.com)
